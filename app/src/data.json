@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:25:34.076Z",
+  "updatedAt": "2026-11-30T18:39:47.296Z",
   "msrp": {
     "EXO24": 479,
     "EXO25": 589,
@@ -92,7 +92,7 @@
       {
         "month": "2026-11",
         "price": 429,
-        "ts": "2026-11-29T14:59:34.215Z",
+        "ts": "2026-11-30T18:12:55.043Z",
         "confidence": "structured"
       }
     ],
@@ -106,7 +106,7 @@
       {
         "month": "2026-11",
         "price": 525,
-        "ts": "2026-11-29T14:59:41.961Z",
+        "ts": "2026-11-30T18:13:01.862Z",
         "confidence": "structured"
       }
     ],
@@ -120,7 +120,7 @@
       {
         "month": "2026-11",
         "price": 649,
-        "ts": "2026-11-29T14:59:52.304Z",
+        "ts": "2026-11-30T18:13:11.884Z",
         "confidence": "structured"
       }
     ],
@@ -134,7 +134,7 @@
       {
         "month": "2026-11",
         "price": 499,
-        "ts": "2026-11-29T15:00:09.935Z",
+        "ts": "2026-11-30T18:13:31.030Z",
         "confidence": "structured"
       }
     ],
@@ -148,7 +148,7 @@
       {
         "month": "2026-11",
         "price": 899,
-        "ts": "2026-11-29T15:00:19.641Z",
+        "ts": "2026-11-30T18:13:38.038Z",
         "confidence": "structured"
       }
     ],
@@ -162,7 +162,7 @@
       {
         "month": "2026-11",
         "price": 799,
-        "ts": "2026-11-29T15:03:19.765Z",
+        "ts": "2026-11-30T18:16:42.300Z",
         "confidence": "structured"
       }
     ],
@@ -176,7 +176,7 @@
       {
         "month": "2026-11",
         "price": 899,
-        "ts": "2026-11-29T15:03:30.427Z",
+        "ts": "2026-11-30T18:16:52.950Z",
         "confidence": "structured"
       }
     ],
@@ -190,7 +190,7 @@
       {
         "month": "2026-11",
         "price": 1349,
-        "ts": "2026-11-29T15:03:48.845Z",
+        "ts": "2026-11-30T18:17:09.355Z",
         "confidence": "structured"
       }
     ],
@@ -204,7 +204,7 @@
       {
         "month": "2026-11",
         "price": 1349,
-        "ts": "2026-11-29T15:03:55.856Z",
+        "ts": "2026-11-30T18:17:17.524Z",
         "confidence": "structured"
       }
     ],
@@ -218,7 +218,7 @@
       {
         "month": "2026-11",
         "price": 2099,
-        "ts": "2026-11-29T15:04:05.006Z",
+        "ts": "2026-11-30T18:17:27.757Z",
         "confidence": "structured"
       }
     ],
@@ -232,7 +232,7 @@
       {
         "month": "2026-11",
         "price": 539,
-        "ts": "2026-11-29T15:04:33.723Z",
+        "ts": "2026-11-30T18:17:54.706Z",
         "confidence": "structured"
       }
     ],
@@ -246,7 +246,7 @@
       {
         "month": "2026-11",
         "price": 789,
-        "ts": "2026-11-29T15:04:43.653Z",
+        "ts": "2026-11-30T18:18:02.242Z",
         "confidence": "structured"
       }
     ],
@@ -260,7 +260,7 @@
       {
         "month": "2026-11",
         "price": 999,
-        "ts": "2026-11-29T15:04:53.919Z",
+        "ts": "2026-11-30T18:18:11.281Z",
         "confidence": "structured"
       }
     ],
@@ -274,7 +274,7 @@
       {
         "month": "2026-11",
         "price": 799,
-        "ts": "2026-11-29T15:05:59.292Z",
+        "ts": "2026-11-30T18:19:18.055Z",
         "confidence": "structured"
       }
     ],
@@ -288,7 +288,7 @@
       {
         "month": "2026-11",
         "price": 899,
-        "ts": "2026-11-29T15:06:07.671Z",
+        "ts": "2026-11-30T18:19:29.531Z",
         "confidence": "structured"
       }
     ],
@@ -302,7 +302,7 @@
       {
         "month": "2026-11",
         "price": 1349,
-        "ts": "2026-11-29T15:06:24.963Z",
+        "ts": "2026-11-30T18:19:47.106Z",
         "confidence": "structured"
       }
     ],
@@ -316,7 +316,7 @@
       {
         "month": "2026-11",
         "price": 1349,
-        "ts": "2026-11-29T15:06:34.507Z",
+        "ts": "2026-11-30T18:19:58.215Z",
         "confidence": "structured"
       }
     ],
@@ -330,7 +330,7 @@
       {
         "month": "2026-11",
         "price": 2099,
-        "ts": "2026-11-29T15:06:44.513Z",
+        "ts": "2026-11-30T18:20:07.579Z",
         "confidence": "structured"
       }
     ],
@@ -344,7 +344,7 @@
       {
         "month": "2026-11",
         "price": 539,
-        "ts": "2026-11-29T15:07:12.817Z",
+        "ts": "2026-11-30T18:20:34.151Z",
         "confidence": "structured"
       }
     ],
@@ -358,7 +358,7 @@
       {
         "month": "2026-11",
         "price": 789,
-        "ts": "2026-11-29T15:07:23.506Z",
+        "ts": "2026-11-30T18:20:41.061Z",
         "confidence": "structured"
       }
     ],
@@ -372,7 +372,7 @@
       {
         "month": "2026-11",
         "price": 999,
-        "ts": "2026-11-29T15:07:29.905Z",
+        "ts": "2026-11-30T18:20:51.782Z",
         "confidence": "structured"
       }
     ],
@@ -386,7 +386,7 @@
       {
         "month": "2026-11",
         "price": 429,
-        "ts": "2026-11-29T15:14:03.714Z",
+        "ts": "2026-11-30T18:27:40.454Z",
         "confidence": "selector"
       }
     ],
@@ -400,7 +400,7 @@
       {
         "month": "2026-11",
         "price": 525,
-        "ts": "2026-11-29T15:14:15.850Z",
+        "ts": "2026-11-30T18:27:52.559Z",
         "confidence": "selector"
       }
     ],
@@ -414,7 +414,7 @@
       {
         "month": "2026-11",
         "price": 639,
-        "ts": "2026-11-29T15:14:27.060Z",
+        "ts": "2026-11-30T18:28:06.015Z",
         "confidence": "selector"
       }
     ],
@@ -428,7 +428,7 @@
       {
         "month": "2026-11",
         "price": 849,
-        "ts": "2026-11-29T15:14:38.930Z",
+        "ts": "2026-11-30T18:28:17.061Z",
         "confidence": "selector"
       }
     ],
@@ -442,7 +442,7 @@
       {
         "month": "2026-11",
         "price": 1360,
-        "ts": "2026-11-29T15:15:07.593Z",
+        "ts": "2026-11-30T18:28:53.407Z",
         "confidence": "selector"
       }
     ],
@@ -456,7 +456,7 @@
       {
         "month": "2026-11",
         "price": 1360,
-        "ts": "2026-11-29T15:15:33.954Z",
+        "ts": "2026-11-30T18:29:17.103Z",
         "confidence": "selector"
       }
     ],
@@ -470,7 +470,7 @@
       {
         "month": "2026-11",
         "price": 1360,
-        "ts": "2026-11-29T15:15:46.667Z",
+        "ts": "2026-11-30T18:29:29.146Z",
         "confidence": "selector"
       }
     ],
@@ -484,7 +484,7 @@
       {
         "month": "2026-11",
         "price": 539,
-        "ts": "2026-11-29T15:16:34.128Z",
+        "ts": "2026-11-30T18:30:15.402Z",
         "confidence": "structured"
       }
     ],
@@ -498,7 +498,7 @@
       {
         "month": "2026-11",
         "price": 796,
-        "ts": "2026-11-29T15:16:42.302Z",
+        "ts": "2026-11-30T18:30:24.043Z",
         "confidence": "structured"
       }
     ],
@@ -512,7 +512,7 @@
       {
         "month": "2026-11",
         "price": 999,
-        "ts": "2026-11-29T15:16:50.186Z",
+        "ts": "2026-11-30T18:30:34.881Z",
         "confidence": "structured"
       }
     ],
@@ -526,7 +526,7 @@
       {
         "month": "2026-11",
         "price": 999,
-        "ts": "2026-11-29T15:17:00.242Z",
+        "ts": "2026-11-30T18:30:48.791Z",
         "confidence": "selector"
       }
     ],
@@ -540,7 +540,7 @@
       {
         "month": "2026-11",
         "price": 429,
-        "ts": "2026-11-29T15:17:11.885Z",
+        "ts": "2026-11-30T18:30:58.651Z",
         "confidence": "selector"
       }
     ],
@@ -554,7 +554,7 @@
       {
         "month": "2026-11",
         "price": 525,
-        "ts": "2026-11-29T15:17:22.613Z",
+        "ts": "2026-11-30T18:31:08.314Z",
         "confidence": "selector"
       }
     ],
@@ -568,7 +568,7 @@
       {
         "month": "2026-11",
         "price": 649,
-        "ts": "2026-11-29T15:17:33.806Z",
+        "ts": "2026-11-30T18:31:20.589Z",
         "confidence": "selector"
       }
     ],
@@ -582,7 +582,7 @@
       {
         "month": "2026-11",
         "price": 849,
-        "ts": "2026-11-29T15:17:45.299Z",
+        "ts": "2026-11-30T18:31:34.046Z",
         "confidence": "selector"
       }
     ],
@@ -596,8 +596,148 @@
       {
         "month": "2026-11",
         "price": 799,
-        "ts": "2026-11-29T15:18:07.624Z",
+        "ts": "2026-11-30T18:31:56.751Z",
         "confidence": "selector"
+      }
+    ],
+    "SC305|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 799,
+        "ts": "2026-10-31T07:01:36.011Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 799,
+        "ts": "2026-11-30T18:37:55.261Z",
+        "confidence": "structured"
+      }
+    ],
+    "SC307|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 999,
+        "ts": "2026-10-31T07:01:44.191Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 999,
+        "ts": "2026-11-30T18:38:02.949Z",
+        "confidence": "structured"
+      }
+    ],
+    "SC2070|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 888,
+        "ts": "2026-10-31T07:01:51.959Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 888,
+        "ts": "2026-11-30T18:38:13.548Z",
+        "confidence": "structured"
+      }
+    ],
+    "SC4070|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 2099,
+        "ts": "2026-10-31T07:02:23.888Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 2099,
+        "ts": "2026-11-30T18:38:48.127Z",
+        "confidence": "structured"
+      }
+    ],
+    "SC3010|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 3599,
+        "ts": "2026-10-31T07:02:34.555Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 3599,
+        "ts": "2026-11-30T18:38:57.099Z",
+        "confidence": "structured"
+      }
+    ],
+    "SC3012|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 4499,
+        "ts": "2026-10-31T07:02:41.641Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 4499,
+        "ts": "2026-11-30T18:39:04.269Z",
+        "confidence": "structured"
+      }
+    ],
+    "TS107|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 539,
+        "ts": "2026-10-31T07:02:48.747Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 539,
+        "ts": "2026-11-30T18:39:11.808Z",
+        "confidence": "structured"
+      }
+    ],
+    "TS108|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 789,
+        "ts": "2026-10-31T07:02:57.546Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 789,
+        "ts": "2026-11-30T18:39:19.268Z",
+        "confidence": "structured"
+      }
+    ],
+    "TS110|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 999,
+        "ts": "2026-10-31T07:03:04.834Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 999,
+        "ts": "2026-11-30T18:39:29.543Z",
+        "confidence": "structured"
+      }
+    ],
+    "TS112|vonbroenner": [
+      {
+        "month": "2026-10",
+        "price": 1249,
+        "ts": "2026-10-31T07:03:11.631Z",
+        "confidence": "structured"
+      },
+      {
+        "month": "2026-11",
+        "price": 1249,
+        "ts": "2026-11-30T18:39:40.279Z",
+        "confidence": "structured"
       }
     ],
     "SC305|musiker": [
@@ -709,146 +849,6 @@
         "month": "2026-11",
         "price": 1119,
         "ts": "2026-11-29T15:22:32.333Z",
-        "confidence": "structured"
-      }
-    ],
-    "SC305|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 799,
-        "ts": "2026-10-31T07:01:36.011Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 799,
-        "ts": "2026-11-29T15:23:55.438Z",
-        "confidence": "structured"
-      }
-    ],
-    "SC307|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 999,
-        "ts": "2026-10-31T07:01:44.191Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 999,
-        "ts": "2026-11-29T15:24:04.538Z",
-        "confidence": "structured"
-      }
-    ],
-    "SC2070|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 888,
-        "ts": "2026-10-31T07:01:51.959Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 888,
-        "ts": "2026-11-29T15:24:12.237Z",
-        "confidence": "structured"
-      }
-    ],
-    "SC4070|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 2099,
-        "ts": "2026-10-31T07:02:23.888Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 2099,
-        "ts": "2026-11-29T15:24:42.603Z",
-        "confidence": "structured"
-      }
-    ],
-    "SC3010|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 3599,
-        "ts": "2026-10-31T07:02:34.555Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 3599,
-        "ts": "2026-11-29T15:24:49.490Z",
-        "confidence": "structured"
-      }
-    ],
-    "SC3012|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 4499,
-        "ts": "2026-10-31T07:02:41.641Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 4499,
-        "ts": "2026-11-29T15:24:55.500Z",
-        "confidence": "structured"
-      }
-    ],
-    "TS107|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 539,
-        "ts": "2026-10-31T07:02:48.747Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 539,
-        "ts": "2026-11-29T15:25:04.516Z",
-        "confidence": "structured"
-      }
-    ],
-    "TS108|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 789,
-        "ts": "2026-10-31T07:02:57.546Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 789,
-        "ts": "2026-11-29T15:25:11.893Z",
-        "confidence": "structured"
-      }
-    ],
-    "TS110|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 999,
-        "ts": "2026-10-31T07:03:04.834Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 999,
-        "ts": "2026-11-29T15:25:20.150Z",
-        "confidence": "structured"
-      }
-    ],
-    "TS112|vonbroenner": [
-      {
-        "month": "2026-10",
-        "price": 1249,
-        "ts": "2026-10-31T07:03:11.631Z",
-        "confidence": "structured"
-      },
-      {
-        "month": "2026-11",
-        "price": 1249,
-        "ts": "2026-11-29T15:25:26.842Z",
         "confidence": "structured"
       }
     ],
