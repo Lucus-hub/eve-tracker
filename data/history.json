@@ -1724,6 +1724,22 @@
         "ts": "2026-10-19T16:30:00.000Z",
         "confidence": "manual"
       }
+    ],
+    "EXO24|sonovente": [
+      {
+        "month": "2026-12",
+        "price": 429,
+        "ts": "2026-12-21T09:19:08.923Z",
+        "confidence": "manual"
+      }
+    ],
+    "EXO25|sonovente": [
+      {
+        "month": "2026-12",
+        "price": 525,
+        "ts": "2026-12-21T09:19:08.923Z",
+        "confidence": "manual"
+      }
     ]
   }
 }
