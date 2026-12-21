@@ -18,14 +18,18 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Add Sonovente EXO24 429 EUR and EXO25 525 EUR (v28, manual dated)
+      - name: Add EXO24 and EXO25 direct pages to sonoventePages (v29)
         run: |
-          node -e 'const fs=require("fs");const d=JSON.parse(fs.readFileSync("data/history.json","utf8"));const ts=new Date().toISOString();d.history["EXO24|sonovente"]=[{month:new Date().toISOString().slice(0,7),price:429,ts:ts,confidence:"manual"}];d.history["EXO25|sonovente"]=[{month:new Date().toISOString().slice(0,7),price:525,ts:ts,confidence:"manual"}];fs.writeFileSync("data/history.json",JSON.stringify(d,null,2)+String.fromCharCode(10))'
+          node -e 'const fs=require("fs");const p="scraper/scraper.ts";let c=fs.readFileSync(p,"utf8");const marker="const sonoventePages: Record<string, string> = {";const add="\n  \"EXO24\": \"eve-audio-exo-24-p129301\",\n  \"EXO25\": \"eve-audio-exo-25-p129305\",";if(c.includes("p129301")){console.log("deja patche")}else{if(!c.includes(marker)){throw new Error("marqueur introuvable")}c=c.replace(marker,marker+add);fs.writeFileSync(p,c);console.log("sonoventePages complete")}'
 
-      - name: Commit v28
+      - name: Seed Sonovente EXO24 429 EUR and EXO25 525 EUR (manual dated)
+        run: |
+          node -e 'const fs=require("fs");const d=JSON.parse(fs.readFileSync("data/history.json","utf8"));const ts=new Date().toISOString();const m=ts.slice(0,7);d.history["EXO24|sonovente"]=[{month:m,price:429,ts:ts,confidence:"manual"}];d.history["EXO25|sonovente"]=[{month:m,price:525,ts:ts,confidence:"manual"}];fs.writeFileSync("data/history.json",JSON.stringify(d,null,2)+String.fromCharCode(10))'
+
+      - name: Commit v29
         run: |
           git config user.name "eve-tracker-bot"
           git config user.email "actions@github.com"
-          git add data/history.json
-          git commit -m "add v28: Sonovente EXO24 429 EUR, EXO25 525 EUR (verified on product pages)"
+          git add scraper/scraper.ts data/history.json
+          git commit -m "add v29: Sonovente direct pages EXO24/EXO25 + manual prices 429/525 EUR"
           git push
