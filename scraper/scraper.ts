@@ -211,6 +211,8 @@ const michenaudIds: Record<string, number> = {
 // IDs produits (p58993â¦). Fiches directes vÃ©rifiÃ©es le 15/10/2026 ; les packs
 // "la paire" ne sont PAS rÃ©fÃ©rencÃ©s ici (jamais de prix de paire).
 const sonoventePages: Record<string, string> = {
+  "EXO24": "eve-audio-exo-24-p129301",
+  "EXO25": "eve-audio-exo-25-p129305",
   "SC203SET": "eve-audio-sc203-la-paire-p58993",
   "SC305": "eve-audio-sc305-la-piece-p58996",
   "SC307": "eve-audio-sc307-la-piece-p58999",
